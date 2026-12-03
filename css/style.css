@@ -152,3 +152,7 @@ figcaption{font-size:13px;color:var(--muted);margin-top:8px}
   .tl-group{padding:14px 16px}
   .tl-date{order:0;font-weight:600}
 }
+
+.disclaimer{background:var(--band);border-bottom:1px solid var(--rule);font-size:13px;line-height:1.45;color:#555}
+.disclaimer .wrap{display:flex;gap:10px;align-items:baseline;padding-top:9px;padding-bottom:9px}
+.disc-label{flex:none;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--scarlet)}
