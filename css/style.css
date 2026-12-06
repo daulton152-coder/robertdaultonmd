@@ -186,3 +186,7 @@ figcaption{font-size:13px;color:var(--muted);margin-top:8px}
 .poster-card h3{font-size:15px;line-height:1.35}
 /* Embedded podcast players */
 .podcast-player{display:block;width:100%;border:0;margin:4px 0}
+.card-wide{grid-column:1/-1}
+.episodes{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px 24px;margin:4px 0}
+.episode .episode-title{font-weight:600;color:var(--ink);font-size:15px;margin:0}
+.episode .meta{margin:2px 0 6px}
