@@ -184,3 +184,5 @@ figcaption{font-size:13px;color:var(--muted);margin-top:8px}
 .poster-thumb:hover img,.poster-thumb:focus img{transform:scale(1.02)}
 .poster-zoom{position:absolute;right:8px;bottom:8px;background:rgba(34,34,34,.8);color:#fff;font-size:12px;padding:4px 8px}
 .poster-card h3{font-size:15px;line-height:1.35}
+/* Embedded podcast players */
+.podcast-player{display:block;width:100%;border:0;margin:4px 0}
