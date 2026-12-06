@@ -156,3 +156,23 @@ figcaption{font-size:13px;color:var(--muted);margin-top:8px}
 .disclaimer{background:var(--band);border-bottom:1px solid var(--rule);font-size:13px;line-height:1.45;color:#555}
 .disclaimer .wrap{display:flex;gap:10px;align-items:baseline;padding-top:9px;padding-bottom:9px}
 .disc-label{flex:none;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--scarlet)}
+
+/* Growth plan table */
+.plan-wrap{margin:16px 0 8px;overflow-x:auto}
+.plan-table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:14px;line-height:1.5;color:var(--body)}
+.plan-table thead th{text-align:left;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid var(--scarlet);padding:10px 12px}
+.plan-table td,.plan-table tbody th{vertical-align:top;padding:14px 12px;border-bottom:1px solid var(--rule);text-align:left}
+.plan-table tbody th{font-weight:400}
+.plan-table thead th:first-child{width:16%}
+.plan-table thead th:not(:first-child){width:21%}
+.plan-table tbody th strong{display:block;color:var(--ink);font-weight:600}
+.plan-table tbody th span{display:block;color:var(--muted);font-size:13px}
+.plan-table tbody tr:nth-child(even){background:var(--band)}
+@media (max-width:760px){
+  .plan-table thead{display:none}
+  .plan-table,.plan-table tbody,.plan-table tr,.plan-table td,.plan-table tbody th{display:block;width:100%}
+  .plan-table tr{border-bottom:1px solid var(--rule);padding:8px 0}
+  .plan-table td,.plan-table tbody th{border:0;padding:6px 12px}
+  .plan-table td:empty{display:none}
+  .plan-table td::before{content:attr(data-label);display:block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+}
