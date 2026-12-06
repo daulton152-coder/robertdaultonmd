@@ -195,3 +195,4 @@ figcaption{font-size:13px;color:var(--muted);margin-top:8px}
 .photo-pair figure{margin:0}
 .photo-pair img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 35%}
 @media (max-width:560px){.photo-pair{grid-template-columns:1fr}}
+h3.sub{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:8px 0 12px}
